@@ -1,0 +1,15 @@
+# Credenciais / segredos — NUNCA versionar
+config/db_config.py
+.env
+*.env
+
+# Config local do Claude Code (contém permissões/paths locais e tokens colados)
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# Saídas e logs (dados internos)
+logs/
+output/
